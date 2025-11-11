@@ -1,6 +1,10 @@
+<script src="app/views/estilos/js/bootstap.js"></script>
+<link rel ="stylesheet" href="app/views/estilos/css/bootstap.css">
+
 <?php 
+require_once __DIR__ . '/app/controllers/UserController.php';
 
-require_once __DIR__ . '/app/models/Connection.php';
-Connection :: conectar();
+$userController = new UserController();
 
+$userController-> getAllUsers();
 ?>
